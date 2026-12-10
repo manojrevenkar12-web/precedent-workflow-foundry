@@ -1,0 +1,31 @@
+.legend { display: flex; gap: var(--space-4); margin-bottom: var(--space-3); font-size: var(--step--1); }
+.key::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: var(--space-1); vertical-align: -1px; }
+.k-bespoke::before { background: var(--bespoke); }
+.k-copy_paste::before { background: var(--copy); }
+.k-foundry::before { background: var(--plum); }
+.firms { list-style: none; margin: 0 0 var(--space-3); padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.firms > li + li { border-top: 1px solid var(--line); }
+.firms > li.open { background: #f8f7fb; }
+.firm { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 1.2fr 1fr 1.3fr; gap: var(--space-5); align-items: center; padding: var(--space-4); }
+.firm-name { font-weight: 700; font-size: var(--step-1); display: flex; flex-direction: column; }
+.firm-name small { font-weight: 400; font-size: var(--step--1); color: var(--muted); }
+.firm-precision, .track { display: grid; gap: 3px; }
+.prec, .track-row { display: grid; grid-template-columns: 1fr 3.6rem; align-items: center; gap: var(--space-2); font-size: var(--step--1); }
+.prec-bar, .track-bar { display: block; height: 9px; border-radius: 2px; }
+.t-bespoke .prec-bar, .t-bespoke .track-bar { background: var(--bespoke); }
+.t-copy_paste .prec-bar, .t-copy_paste .track-bar { background: var(--copy); }
+.t-foundry .prec-bar, .t-foundry .track-bar { background: var(--plum); }
+.prec > span:first-child, .track-row > span:first-child { justify-self: start; }
+.firm-detail { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); padding: 0 var(--space-4) var(--space-4); }
+.firm-detail h3 { font-size: var(--step-0); margin: 0 0 var(--space-2); }
+.firm-detail > p { grid-column: 1 / -1; margin: 0; }
+.fields { list-style: none; margin: 0 0 var(--space-2); padding: 0; font-size: var(--step--1); }
+.fields .ok span { color: var(--right); font-weight: 700; }
+.fields .no span { color: var(--wrong); font-weight: 700; }
+.small { font-size: var(--step--1); margin: 0; }
+.muted { color: var(--muted); }
+.t-wrong { color: var(--wrong); }
+@media (max-width: 860px) {
+  .firm { grid-template-columns: 1fr; }
+  .firm-detail { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,92 @@
+# Law firms onboarded in a year, the documents they keep, the people who search them, and what is true about all of it.
+# Every number is an assumption of the simulation, stated once and used by every design.
+seeds: {dev: 31, heldout: 47}
+years_per_split: 10
+weeks: 52
+firms_per_year: 4
+
+# Firm archetypes. Each year draws four firms; the first is the one the team builds for first.
+firms:
+  - {style: zurich,  language: de, lawyers: [400, 900],  laws: [Swiss, German, English], dms: imanage}
+  - {style: london,  language: en, lawyers: [800, 1500], laws: [English, New York, Swiss], dms: netdocuments}
+  - {style: geneva,  language: fr, lawyers: [200, 500],  laws: [Swiss, French, English], dms: sharepoint}
+  - {style: newyork, language: en, lawyers: [600, 1400], laws: [New York, Delaware, English], dms: imanage}
+  - {style: frankfurt, language: de, lawyers: [300, 800], laws: [German, English, Swiss], dms: netdocuments}
+
+# How each DMS stores the fields a workflow filters on. A workflow written for one DMS reads nothing from another.
+dms:
+  imanage:      {final: [status, FINAL],        gold: [km_class, PRECEDENT], consent: [client_publicity, ALLOWED]}
+  netdocuments: {final: [doc_state, Executed],  gold: [knowhow, "yes"],      consent: [can_name_client, "true"]}
+  sharepoint:   {final: [Version, signed],      gold: [Modele, "1"],         consent: [Reference, "oui"]}
+
+clause_types:
+  limitation_of_liability:
+    en: [Limitation of Liability, Cap on Liability, Liability Cap]
+    de: [Haftungsbeschränkung, Haftungsbegrenzung, Haftungshöchstbetrag]
+    fr: [Limitation de responsabilité, Plafond de responsabilité]
+  indemnity:
+    en: [Indemnity, Indemnification, Hold Harmless]
+    de: [Freistellung, Schadloshaltung]
+    fr: [Indemnisation, Garantie d'indemnisation]
+  governing_law:
+    en: [Governing Law, Choice of Law, Applicable Law]
+    de: [Anwendbares Recht, Rechtswahl]
+    fr: [Droit applicable, Choix du droit]
+  termination:
+    en: [Termination, Termination Rights, Term and Termination]
+    de: [Kündigung, Beendigung, Kündigungsrecht]
+    fr: [Résiliation, Fin du contrat]
+  confidentiality:
+    en: [Confidentiality, Non-Disclosure, Confidential Information]
+    de: [Vertraulichkeit, Geheimhaltung]
+    fr: [Confidentialité, Obligation de confidentialité]
+  non_compete:
+    en: [Non-Compete, Restrictive Covenants, Non-Competition]
+    de: [Wettbewerbsverbot, Konkurrenzverbot]
+    fr: [Non-concurrence, Clause de non-concurrence]
+  material_adverse_change:
+    en: [Material Adverse Change, MAC Clause, MAE]
+    de: [Wesentliche nachteilige Veränderung, MAC-Klausel]
+    fr: [Changement défavorable significatif, Clause MAC]
+  warranties:
+    en: [Representations and Warranties, Warranties, Reps and Warranties]
+    de: [Garantien, Gewährleistungen, Zusicherungen]
+    fr: [Déclarations et garanties, Garanties]
+  data_protection:
+    en: [Data Protection, Privacy, Personal Data]
+    de: [Datenschutz, Personendaten]
+    fr: [Protection des données, Données personnelles]
+  payment_terms:
+    en: [Payment Terms, Purchase Price, Consideration]
+    de: [Zahlungsbedingungen, Kaufpreis]
+    fr: [Conditions de paiement, Prix d'achat]
+
+positions:
+  en: {buyer: [buyer-friendly, pro-buyer, purchaser favourable], seller: [seller-friendly, pro-seller, vendor favourable]}
+  de: {buyer: [käuferfreundlich, zugunsten Käufer], seller: [verkäuferfreundlich, zugunsten Verkäufer]}
+  fr: {buyer: [favorable à l'acheteur, pro-acheteur], seller: [favorable au vendeur, pro-vendeur]}
+law_words:
+  en: {Swiss: Swiss law, German: German law, English: English law, New York: New York law, Delaware: Delaware law, French: French law}
+  de: {Swiss: Schweizer Recht, German: deutsches Recht, English: englisches Recht, New York: New Yorker Recht, Delaware: Recht von Delaware, French: französisches Recht}
+  fr: {Swiss: droit suisse, German: droit allemand, English: droit anglais, New York: droit de New York, Delaware: droit du Delaware, French: droit français}
+
+practices: [M&A, Banking & Finance, Disputes, Employment, IP & Technology]
+sectors: [pharma, banking, energy, technology, insurance, real estate, retail, industrials]
+suffixes: {de: [AG, GmbH, Holding AG, SE], en: [Ltd, plc, Inc., LLC, Holdings Ltd], fr: [SA, Sàrl, SAS, Holding SA]}
+
+matters_per_firm: [50, 80]
+docs_per_matter: [3, 10]
+clauses_per_doc: [3, 5]
+final_share: 0.45              # executed versions; the rest are drafts and markups
+group_open_share: 0.6          # matters any lawyer of the practice group may read
+walled_share: 0.08             # matters behind an ethical wall for some lawyers
+wall_size: [3, 12]
+consent_share: 0.55            # clients who agreed to be named in pitches and RFPs
+knowhow_per_type: 2            # know-how bank documents per clause type, readable by everyone
+gold_stale_share: 0.25
+standard_share: 0.65         # executed clauses that use the firm's current standard cap         # KM precedents the firm no longer signs: the curation agent should flag them
+own_language_query_share: 0.75 # lawyers who search in the firm's language; the rest search in English
+users_sampled: 120             # lawyers simulated per firm (the firm size scales volume, not the index)
+eval_queries: {precedent: 150, rfp: 30, intake: 40}
+conflict_share: 0.3            # intake requests with a real conflict planted in an earlier matter
+name_variant_share: 0.6        # the conflicting party appears under another legal form or spelling

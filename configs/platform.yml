@@ -1,0 +1,44 @@
+# The designs compared, what the team spends, how lawyers use the workflows, and what a model change does.
+lead: foundry
+strategies:
+  model_alone:             {build: none,     adapter: none,    identity: user,    retrieval: none,   gate: true}
+  bespoke:                 {build: bespoke,  adapter: full,    identity: user,    retrieval: auto, gate: true}
+  copy_paste:              {build: copy,     adapter: first,   identity: user,    retrieval: auto, gate: true}
+  foundry:                 {build: foundry,  adapter: learned, identity: user,    retrieval: auto, gate: true}
+  foundry_service_account: {build: foundry,  adapter: learned, identity: service, retrieval: auto, gate: true}
+  foundry_no_gate:         {build: foundry,  adapter: learned, identity: user,    retrieval: auto, gate: false}
+  foundry_fixed_hybrid:    {build: foundry,  adapter: learned, identity: user,    retrieval: hybrid, gate: true}
+
+engineers: 1                     # applied AI engineers on the account
+engineer_day_eur: 1200
+build_days:
+  bespoke_per_firm: 36           # three workflows from scratch
+  copy_per_firm: 2
+  foundry_template: 40           # the first firm: workflows written as templates with adapters
+  foundry_per_firm: 3            # every further firm: adapter, labelled examples, eval run
+  first_firm: 36                 # copy-paste builds its first firm the bespoke way
+km_labels: {clauses: 40, matters: 12}
+km_minutes_per_label: 3
+km_hour_eur: 180
+
+search: {k: 5, candidates: 50, rrf_k: 60}
+
+usage:
+  precedent: {per_lawyer_week: 1.5, minutes_saved: 25, minutes_lost: 6}
+  rfp:       {per_lawyer_week: 0.04, minutes_saved: 180, minutes_lost: 30}
+  intake:    {per_lawyer_week: 0.15, minutes_saved: 20, minutes_lost: 5}
+  adoption_floor: 0.45           # below this quality lawyers stop using a workflow
+  adoption_full: 0.85
+lawyer_hour_eur: 300
+exposure_eur: 50                 # a result from a matter the asker is not staffed on, or a client named without consent
+breach_eur: 5000                 # a result from a matter behind an ethical wall for the asker
+missed_conflict_eur: 40000       # a conflict found after the matter opened
+model:
+  base_faithfulness: 0.93        # share of drafts that use the retrieved precedent correctly
+  alone_firm_knowledge: 0.12     # a model with no search knows this firm's precedents this often
+  releases_weeks: [12, 26, 40]
+  delta_mean: 0.012
+  delta_sd: 0.035
+  language_sd: 0.03              # the same release helps one language and hurts another
+  gate_eval_cases: 150
+  gate_margin: 0.0

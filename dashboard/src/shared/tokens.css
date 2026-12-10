@@ -1,0 +1,34 @@
+:root {
+  --ink: #1d1b2e;
+  --muted: #5f5c6e;
+  --page: #f2f1f5;
+  --card: #fdfdfe;
+  --line: #dcd9e3;
+  --plum: #5a3e85;          /* the foundry */
+  --plum-wash: #ebe5f3;
+  --copy: #9a6a12;          /* copied workflows */
+  --copy-wash: #f5ecdb;
+  --bespoke: #8a879a;       /* built from scratch */
+  --wrong: #a8322d;         /* leaks, breaches, misses */
+  --wrong-wash: #f6e1df;
+  --right: #2f6b4f;         /* learned, held */
+  --right-wash: #e0ede6;
+  --shipped: var(--right);
+  --blocked: var(--wrong);
+  --field: var(--plum);
+  --field-wash: var(--plum-wash);
+  --radius-sm: 3px;
+  --radius-lg: 6px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 40px; --space-7: 64px;
+  --font: "Source Sans 3", system-ui, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --step--1: 0.85rem; --step-0: 1rem; --step-1: 1.2rem; --step-2: 1.7rem; --step-3: 2.4rem;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--font); font-size: var(--step-0); line-height: 1.5; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; }
+code { font-family: var(--mono); font-size: 0.85em; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
