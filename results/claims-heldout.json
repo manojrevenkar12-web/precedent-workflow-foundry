@@ -1,0 +1,266 @@
+{
+ "claims": [
+  {
+   "checks": [
+    {
+     "lhs": 49.0,
+     "ok": true,
+     "op": "<=",
+     "path": "strategies.foundry.engineer_days",
+     "rhs": 57.6
+    },
+    {
+     "lhs": 9.25,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.live_weeks_earlier_vs_bespoke",
+     "rhs": 8.0
+    },
+    {
+     "lhs": 0.9737,
+     "ok": true,
+     "op": ">=",
+     "path": "strategies.foundry.hit",
+     "rhs": 0.9651
+    }
+   ],
+   "holds": true,
+   "id": "foundry_ships_faster_at_bespoke_quality",
+   "text": "Workflows built as templates with learned firm adapters take at most 40% of the engineer days of building each firm from scratch, put firms live at least eight weeks earlier on average, and keep at least 99% of the bespoke precedent-search hit rate."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 10.0,
+     "ok": true,
+     "op": ">=",
+     "path": "compare.foundry_vs_bespoke.net_eur.years_better",
+     "rhs": 10.0
+    },
+    {
+     "lhs": 10.0,
+     "ok": true,
+     "op": ">=",
+     "path": "compare.foundry_vs_copy_paste.net_eur.years_better",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "foundry_beats_bespoke_and_copy_every_year",
+   "text": "The foundry beats bespoke builds and copy-paste reuse on net value in every one of the ten years."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.3696,
+     "ok": true,
+     "op": "<=",
+     "path": "strategies.copy_paste.p_at_5_later",
+     "rhs": 0.431
+    },
+    {
+     "lhs": 0.3304,
+     "ok": true,
+     "op": "<=",
+     "path": "strategies.copy_paste.conflict_recall_later",
+     "rhs": 0.5
+    },
+    {
+     "lhs": 288.6616,
+     "ok": true,
+     "op": ">=",
+     "path": "strategies.copy_paste.rfp_leaks",
+     "rhs": 100.0
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "==",
+     "path": "strategies.foundry.rfp_leaks",
+     "rhs": 0.0
+    }
+   ],
+   "holds": true,
+   "id": "copied_workflows_break_quietly",
+   "text": "A workflow copied unchanged to the next firm keeps at most half the precedent precision at the later firms, finds at most half of the planted conflicts there, and names clients without consent at least 100 times a year, where the foundry names none."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 1.0,
+     "ok": true,
+     "op": ">=",
+     "path": "components.service_exposed_share",
+     "rhs": 0.9
+    },
+    {
+     "lhs": 159.49,
+     "ok": true,
+     "op": ">=",
+     "path": "strategies.foundry_service_account.breach_per_10k",
+     "rhs": 100.0
+    },
+    {
+     "lhs": -2498919.4579,
+     "ok": true,
+     "op": "<",
+     "path": "strategies.foundry_service_account.net_eur",
+     "rhs": 0.0
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "==",
+     "path": "strategies.foundry.exposed_per_10k",
+     "rhs": 0.0
+    }
+   ],
+   "holds": true,
+   "id": "search_as_the_asker",
+   "text": "Searching with a service account instead of the asker's identity shows a result the asker may not read in at least 90% of queries and breaches an ethical wall at least 100 times per 10,000 queries, turning the year's net value negative; searching as the asker exposes nothing."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.8614,
+     "ok": true,
+     "op": ">=",
+     "path": "strategies.foundry.p_at_5",
+     "rhs": 0.829
+    },
+    {
+     "lhs": 10.0,
+     "ok": true,
+     "op": ">=",
+     "path": "compare.foundry_vs_foundry_fixed_hybrid.p_at_5.years_better",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "per_firm_eval_picks_retrieval",
+   "text": "Choosing BM25 or hybrid retrieval per firm on a 40-query KM-labelled set beats always shipping hybrid by at least three points of precision at 5, in every year."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.6,
+     "ok": true,
+     "op": "<=",
+     "path": "strategies.foundry.regressions",
+     "rhs": 1.23
+    }
+   ],
+   "holds": true,
+   "id": "gate_model_releases_per_firm",
+   "text": "Scoring every model release on each firm's eval before it ships cuts drafting regressions reaching a firm by at least 70%."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 1.0,
+     "ok": true,
+     "op": ">=",
+     "path": "components.fields_learned.final",
+     "rhs": 0.95
+    },
+    {
+     "lhs": 1.0,
+     "ok": true,
+     "op": ">=",
+     "path": "components.fields_learned.gold",
+     "rhs": 0.95
+    },
+    {
+     "lhs": 1.0,
+     "ok": true,
+     "op": ">=",
+     "path": "components.fields_learned.consent",
+     "rhs": 0.95
+    },
+    {
+     "lhs": 0.8966,
+     "ok": true,
+     "op": ">=",
+     "path": "components.p_at_5_by_language.de",
+     "rhs": 0.8
+    },
+    {
+     "lhs": 0.8561,
+     "ok": true,
+     "op": ">=",
+     "path": "components.p_at_5_by_language.en",
+     "rhs": 0.8
+    },
+    {
+     "lhs": 0.812,
+     "ok": true,
+     "op": ">=",
+     "path": "components.p_at_5_by_language.fr",
+     "rhs": 0.8
+    },
+    {
+     "lhs": 0.9905,
+     "ok": true,
+     "op": ">=",
+     "path": "components.curation_recall",
+     "rhs": 0.9
+    },
+    {
+     "lhs": 1.0,
+     "ok": true,
+     "op": ">=",
+     "path": "components.curation_precision",
+     "rhs": 0.9
+    }
+   ],
+   "holds": true,
+   "id": "components_measured",
+   "text": "From 52 KM labels the adapter learns which DMS fields mark executed documents, KM precedents and client consent at 95% or more of firms; precedent precision at 5 is at least 0.8 in German, English and French; the curation agent finds at least 90% of stale precedents at 90% precision or better."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.12,
+     "ok": true,
+     "op": "<=",
+     "path": "strategies.model_alone.hit",
+     "rhs": 0.2
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "==",
+     "path": "strategies.model_alone.lawyer_hours",
+     "rhs": 0.0
+    }
+   ],
+   "holds": true,
+   "id": "a_model_alone_is_not_a_product",
+   "text": "A frontier model without the firm's search answers at most one precedent question in five with the firm's own precedent, and lawyers stop using it."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.654,
+     "ok": true,
+     "op": "<",
+     "path": "strategies.foundry.gold_at_1",
+     "rhs": 0.75
+    },
+    {
+     "lhs": 0.5052,
+     "ok": true,
+     "op": "<",
+     "path": "strategies.foundry.rfp_precision",
+     "rhs": 0.67
+    }
+   ],
+   "holds": true,
+   "id": "limits_stated_in_advance",
+   "text": "Limits, stated in advance: the firm's KM precedent ranks first in fewer than three of four searches where one exists, and fewer than two of three RFP experience entries match both the practice and the sector asked for."
+  }
+ ],
+ "held": 9,
+ "split": "heldout",
+ "total": 9
+}

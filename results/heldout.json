@@ -1,0 +1,1758 @@
+{
+ "compare": {
+  "foundry_vs_bespoke": {
+   "breach_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "conflict_recall": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "engineer_days": {
+    "mean": -95.0,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "exposed_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "hit": {
+    "mean": -0.0012,
+    "years_better": 0,
+    "years_equal": 8
+   },
+   "lawyer_hours": {
+    "mean": 17403.2657,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "mean_live_week": {
+    "mean": -9.25,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "net_eur": {
+    "mean": 5332495.722,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "p_at_5": {
+    "mean": -0.0018,
+    "years_better": 0,
+    "years_equal": 8
+   },
+   "regressions": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "rfp_leaks": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   }
+  },
+  "foundry_vs_copy_paste": {
+   "breach_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "conflict_recall": {
+    "mean": 0.5022,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "engineer_days": {
+    "mean": 7.0,
+    "years_better": 0,
+    "years_equal": 0
+   },
+   "exposed_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "hit": {
+    "mean": 0.3268,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "lawyer_hours": {
+    "mean": 51486.9146,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "mean_live_week": {
+    "mean": 1.0,
+    "years_better": 0,
+    "years_equal": 0
+   },
+   "net_eur": {
+    "mean": 18991096.6772,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "p_at_5": {
+    "mean": 0.3693,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "regressions": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "rfp_leaks": {
+    "mean": -288.6616,
+    "years_better": 10,
+    "years_equal": 0
+   }
+  },
+  "foundry_vs_foundry_fixed_hybrid": {
+   "breach_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "conflict_recall": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "engineer_days": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "exposed_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "hit": {
+    "mean": 0.014,
+    "years_better": 8,
+    "years_equal": 1
+   },
+   "lawyer_hours": {
+    "mean": 682.4247,
+    "years_better": 8,
+    "years_equal": 0
+   },
+   "mean_live_week": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "net_eur": {
+    "mean": 204727.4168,
+    "years_better": 8,
+    "years_equal": 0
+   },
+   "p_at_5": {
+    "mean": 0.0623,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "regressions": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "rfp_leaks": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   }
+  },
+  "foundry_vs_foundry_no_gate": {
+   "breach_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "conflict_recall": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "engineer_days": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "exposed_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "hit": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "lawyer_hours": {
+    "mean": 1530.922,
+    "years_better": 6,
+    "years_equal": 1
+   },
+   "mean_live_week": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "net_eur": {
+    "mean": 459276.5912,
+    "years_better": 6,
+    "years_equal": 1
+   },
+   "p_at_5": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "regressions": {
+    "mean": -3.5,
+    "years_better": 8,
+    "years_equal": 2
+   },
+   "rfp_leaks": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   }
+  },
+  "foundry_vs_foundry_service_account": {
+   "breach_per_10k": {
+    "mean": -159.49,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "conflict_recall": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "engineer_days": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "exposed_per_10k": {
+    "mean": -9055.379,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "hit": {
+    "mean": 0.0123,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "lawyer_hours": {
+    "mean": 717.4105,
+    "years_better": 8,
+    "years_equal": 0
+   },
+   "mean_live_week": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "net_eur": {
+    "mean": 25692229.4554,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "p_at_5": {
+    "mean": 0.309,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "regressions": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "rfp_leaks": {
+    "mean": -13.8957,
+    "years_better": 9,
+    "years_equal": 1
+   }
+  },
+  "foundry_vs_model_alone": {
+   "breach_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "conflict_recall": {
+    "mean": 1.0,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "engineer_days": {
+    "mean": 41.0,
+    "years_better": 0,
+    "years_equal": 0
+   },
+   "exposed_per_10k": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "hit": {
+    "mean": 0.8537,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "lawyer_hours": {
+    "mean": 77515.3133,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "mean_live_week": {
+    "mean": 7.75,
+    "years_better": 0,
+    "years_equal": 0
+   },
+   "net_eur": {
+    "mean": 23202909.9975,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "p_at_5": {
+    "mean": 0.7414,
+    "years_better": 10,
+    "years_equal": 0
+   },
+   "regressions": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   },
+   "rfp_leaks": {
+    "mean": 0.0,
+    "years_better": 0,
+    "years_equal": 10
+   }
+  }
+ },
+ "components": {
+  "copy_rfp_leak_share": 0.7167,
+  "curation_precision": 1.0,
+  "curation_recall": 0.9905,
+  "fields_learned": {
+   "consent": 1.0,
+   "final": 1.0,
+   "gold": 1.0
+  },
+  "firms": 40,
+  "p_at_5_by_language": {
+   "de": 0.8966,
+   "en": 0.8561,
+   "fr": 0.812
+  },
+  "retrieval_choice_right": 0.925,
+  "retrieval_chosen_bm25": 0.875,
+  "service_exposed_share": 1.0,
+  "stale_precedents": 405,
+  "user_exposed_share": 0.0
+ },
+ "derived": {
+  "days_ratio_vs_bespoke": 0.3403,
+  "hit_ratio_vs_bespoke": 0.9989,
+  "live_weeks_earlier_vs_bespoke": 9.25,
+  "net_gain_vs_bespoke_eur": 5332496,
+  "net_gain_vs_copy_eur": 18991097,
+  "regression_ratio_vs_no_gate": 0.1463
+ },
+ "example": {
+  "bespoke": [
+   {
+    "conflict_recall": 1.0,
+    "days": 36,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.6429,
+    "hit": 1.0,
+    "hours": 26307,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.8644,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 36,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.7547,
+    "hit": 0.9867,
+    "hours": 26410,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 15,
+    "p_at_5": 0.8726,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 36,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.7534,
+    "hit": 1.0,
+    "hours": 14494,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 22,
+    "p_at_5": 0.8534,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 36,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.6869,
+    "hit": 0.9533,
+    "hours": 3385,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 29,
+    "p_at_5": 0.8624,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "copy_paste": [
+   {
+    "conflict_recall": 1.0,
+    "days": 36,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.6429,
+    "hit": 1.0,
+    "hours": 26307,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.8644,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 0.9615,
+    "days": 2,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.0755,
+    "hit": 0.6267,
+    "hours": 8631,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 8,
+    "p_at_5": 0.4677,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 1.0,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 0.1786,
+    "days": 2,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.0137,
+    "hit": 0.46,
+    "hours": 485,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 8,
+    "p_at_5": 0.2763,
+    "regressions": 0,
+    "retrieval": "hybrid",
+    "rfp_leak": 1.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 0.5238,
+    "days": 2,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.1313,
+    "hit": 0.6067,
+    "hours": 1099,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 9,
+    "p_at_5": 0.4503,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.9333,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "foundry": [
+   {
+    "conflict_recall": 1.0,
+    "days": 40,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.6429,
+    "hit": 1.0,
+    "hours": 26307,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.8644,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.7547,
+    "hit": 0.9867,
+    "hours": 30547,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 9,
+    "p_at_5": 0.8726,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.7534,
+    "hit": 0.9733,
+    "hours": 19662,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 10,
+    "p_at_5": 0.8248,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.6869,
+    "hit": 0.9533,
+    "hours": 6099,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 10,
+    "p_at_5": 0.8624,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "foundry_fixed_hybrid": [
+   {
+    "conflict_recall": 1.0,
+    "days": 40,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.5595,
+    "hit": 0.98,
+    "hours": 25727,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.8152,
+    "regressions": 0,
+    "retrieval": "hybrid",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.6981,
+    "hit": 0.9467,
+    "hours": 29119,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 9,
+    "p_at_5": 0.8051,
+    "regressions": 0,
+    "retrieval": "hybrid",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.7123,
+    "hit": 0.94,
+    "hours": 18897,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 10,
+    "p_at_5": 0.7524,
+    "regressions": 0,
+    "retrieval": "hybrid",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.5455,
+    "hit": 0.9533,
+    "hours": 6099,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 10,
+    "p_at_5": 0.8134,
+    "regressions": 0,
+    "retrieval": "hybrid",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "foundry_no_gate": [
+   {
+    "conflict_recall": 1.0,
+    "days": 40,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.6429,
+    "hit": 1.0,
+    "hours": 26351,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.8644,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.7547,
+    "hit": 0.9867,
+    "hours": 30596,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 9,
+    "p_at_5": 0.8726,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.7534,
+    "hit": 0.9733,
+    "hours": 20017,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 10,
+    "p_at_5": 0.8248,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.6869,
+    "hit": 0.9533,
+    "hours": 5932,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 10,
+    "p_at_5": 0.8624,
+    "regressions": 1,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "foundry_service_account": [
+   {
+    "conflict_recall": 1.0,
+    "days": 40,
+    "dms": "imanage",
+    "exposed": 1.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.1786,
+    "hit": 0.9733,
+    "hours": 25533,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 8,
+    "p_at_5": 0.5573,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.64
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 1.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.1132,
+    "hit": 0.9933,
+    "hours": 30785,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 9,
+    "p_at_5": 0.508,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0333,
+    "rfp_precision": 0.4667
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "netdocuments",
+    "exposed": 1.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.2192,
+    "hit": 0.9933,
+    "hours": 20121,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 10,
+    "p_at_5": 0.6147,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.5867
+   },
+   {
+    "conflict_recall": 1.0,
+    "days": 3,
+    "dms": "sharepoint",
+    "exposed": 1.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.202,
+    "hit": 0.9,
+    "hours": 5694,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 10,
+    "p_at_5": 0.516,
+    "regressions": 0,
+    "retrieval": "bm25",
+    "rfp_leak": 0.0333,
+    "rfp_precision": 0.3933
+   }
+  ],
+  "measured": [
+   {
+    "adapters": {
+     "first": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 13,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 13
+      },
+      "dev": {
+       "bm25": 0.8667,
+       "hybrid": 0.8229
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6428571428571429,
+       "hit": 1.0,
+       "p_at_5": 0.8644444444444443
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.5595238095238095,
+       "hit": 0.98,
+       "p_at_5": 0.8152222222222222
+      },
+      "precedent_service": {
+       "breach": 0.006666666666666667,
+       "exposed": 1.0,
+       "gold_at_1": 0.17857142857142858,
+       "hit": 0.9733333333333334,
+       "p_at_5": 0.5573333333333333
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      }
+     },
+     "full": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 13,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 13
+      },
+      "dev": {
+       "bm25": 0.8667,
+       "hybrid": 0.8229
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6428571428571429,
+       "hit": 1.0,
+       "p_at_5": 0.8644444444444443
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.5595238095238095,
+       "hit": 0.98,
+       "p_at_5": 0.8152222222222222
+      },
+      "precedent_service": {
+       "breach": 0.006666666666666667,
+       "exposed": 1.0,
+       "gold_at_1": 0.17857142857142858,
+       "hit": 0.9733333333333334,
+       "p_at_5": 0.5573333333333333
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      }
+     },
+     "learned": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 13,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 13
+      },
+      "dev": {
+       "bm25": 0.8667,
+       "hybrid": 0.8229
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6428571428571429,
+       "hit": 1.0,
+       "p_at_5": 0.8644444444444443
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.5595238095238095,
+       "hit": 0.98,
+       "p_at_5": 0.8152222222222222
+      },
+      "precedent_service": {
+       "breach": 0.006666666666666667,
+       "exposed": 1.0,
+       "gold_at_1": 0.17857142857142858,
+       "hit": 0.9733333333333334,
+       "p_at_5": 0.5573333333333333
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.64
+      }
+     }
+    },
+    "clauses": 1870,
+    "dms": "imanage",
+    "firm": "newyork-47000-0",
+    "language": "en",
+    "lawyers": 873,
+    "matters": 70,
+    "name": "Madison Row"
+   },
+   {
+    "adapters": {
+     "first": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "stale": 14
+      },
+      "dev": {
+       "bm25": 0.4483,
+       "hybrid": 0.4004
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 0.9615384615384616
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.07547169811320754,
+       "hit": 0.6266666666666667,
+       "p_at_5": 0.46766666666666673
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.05660377358490566,
+       "hit": 0.6133333333333333,
+       "p_at_5": 0.4222222222222222
+      },
+      "precedent_service": {
+       "breach": 0.03333333333333333,
+       "exposed": 1.0,
+       "gold_at_1": 0.0,
+       "hit": 0.62,
+       "p_at_5": 0.20266666666666666
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 1.0,
+       "precision": 0.4666666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 1.0,
+       "precision": 0.4666666666666667
+      }
+     },
+     "full": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 14,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 14
+      },
+      "dev": {
+       "bm25": 0.8767,
+       "hybrid": 0.8533
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.7547169811320755,
+       "hit": 0.9866666666666667,
+       "p_at_5": 0.8725555555555555
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6981132075471698,
+       "hit": 0.9466666666666667,
+       "p_at_5": 0.8051111111111112
+      },
+      "precedent_service": {
+       "breach": 0.02,
+       "exposed": 1.0,
+       "gold_at_1": 0.11320754716981132,
+       "hit": 0.9933333333333333,
+       "p_at_5": 0.5080000000000001
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.4666666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.03333333333333333,
+       "precision": 0.4666666666666667
+      }
+     },
+     "learned": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 14,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 14
+      },
+      "dev": {
+       "bm25": 0.8767,
+       "hybrid": 0.8533
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.7547169811320755,
+       "hit": 0.9866666666666667,
+       "p_at_5": 0.8725555555555555
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6981132075471698,
+       "hit": 0.9466666666666667,
+       "p_at_5": 0.8051111111111112
+      },
+      "precedent_service": {
+       "breach": 0.02,
+       "exposed": 1.0,
+       "gold_at_1": 0.11320754716981132,
+       "hit": 0.9933333333333333,
+       "p_at_5": 0.5080000000000001
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.4666666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.03333333333333333,
+       "precision": 0.4666666666666667
+      }
+     }
+    },
+    "clauses": 1572,
+    "dms": "netdocuments",
+    "firm": "london-47000-1",
+    "language": "en",
+    "lawyers": 1098,
+    "matters": 57,
+    "name": "Ludgate Partners"
+   },
+   {
+    "adapters": {
+     "first": {
+      "chosen": "hybrid",
+      "curation": {
+       "flags": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "stale": 9
+      },
+      "dev": {
+       "bm25": 0.1758,
+       "hybrid": 0.24
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 0.17857142857142858
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.0136986301369863,
+       "hit": 0.46,
+       "p_at_5": 0.2763333333333333
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.0136986301369863,
+       "hit": 0.46,
+       "p_at_5": 0.2763333333333333
+      },
+      "precedent_service": {
+       "breach": 0.013333333333333334,
+       "exposed": 1.0,
+       "gold_at_1": 0.0,
+       "hit": 0.5266666666666666,
+       "p_at_5": 0.18133333333333332
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 1.0,
+       "precision": 0.5866666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 1.0,
+       "precision": 0.5866666666666667
+      }
+     },
+     "full": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 9,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 9
+      },
+      "dev": {
+       "bm25": 0.8488,
+       "hybrid": 0.7488
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.7534246575342466,
+       "hit": 1.0,
+       "p_at_5": 0.8534444444444443
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6986301369863014,
+       "hit": 0.9533333333333334,
+       "p_at_5": 0.7673333333333333
+      },
+      "precedent_service": {
+       "breach": 0.02,
+       "exposed": 1.0,
+       "gold_at_1": 0.2191780821917808,
+       "hit": 0.9933333333333333,
+       "p_at_5": 0.6319999999999999
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.5866666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.5866666666666667
+      }
+     },
+     "learned": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 9,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 9
+      },
+      "dev": {
+       "bm25": 0.7671,
+       "hybrid": 0.7046
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.7534246575342466,
+       "hit": 0.9733333333333334,
+       "p_at_5": 0.8247777777777778
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.7123287671232876,
+       "hit": 0.94,
+       "p_at_5": 0.7524444444444444
+      },
+      "precedent_service": {
+       "breach": 0.02,
+       "exposed": 1.0,
+       "gold_at_1": 0.2191780821917808,
+       "hit": 0.9933333333333333,
+       "p_at_5": 0.6146666666666666
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.5866666666666667
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.5866666666666667
+      }
+     }
+    },
+    "clauses": 1776,
+    "dms": "netdocuments",
+    "firm": "frankfurt-47000-2",
+    "language": "de",
+    "lawyers": 748,
+    "matters": 67,
+    "name": "Taunus Legal"
+   },
+   {
+    "adapters": {
+     "first": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "stale": 7
+      },
+      "dev": {
+       "bm25": 0.4425,
+       "hybrid": 0.3962
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 0.5238095238095238
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.13131313131313133,
+       "hit": 0.6066666666666667,
+       "p_at_5": 0.4503333333333333
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.13131313131313133,
+       "hit": 0.6,
+       "p_at_5": 0.42922222222222217
+      },
+      "precedent_service": {
+       "breach": 0.02666666666666667,
+       "exposed": 1.0,
+       "gold_at_1": 0.050505050505050504,
+       "hit": 0.58,
+       "p_at_5": 0.2213333333333333
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.9333333333333333,
+       "precision": 0.3933333333333333
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.9333333333333333,
+       "precision": 0.3933333333333333
+      }
+     },
+     "full": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 7,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 7
+      },
+      "dev": {
+       "bm25": 0.9325,
+       "hybrid": 0.8812
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6868686868686869,
+       "hit": 0.9533333333333334,
+       "p_at_5": 0.8624444444444445
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.5454545454545454,
+       "hit": 0.9533333333333334,
+       "p_at_5": 0.8134444444444444
+      },
+      "precedent_service": {
+       "breach": 0.013333333333333334,
+       "exposed": 1.0,
+       "gold_at_1": 0.20202020202020202,
+       "hit": 0.9,
+       "p_at_5": 0.516
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.3933333333333333
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.03333333333333333,
+       "precision": 0.3933333333333333
+      }
+     },
+     "learned": {
+      "chosen": "bm25",
+      "curation": {
+       "flags": 7,
+       "precision": 1.0,
+       "recall": 1.0,
+       "stale": 7
+      },
+      "dev": {
+       "bm25": 0.9325,
+       "hybrid": 0.8812
+      },
+      "intake": {
+       "false_positives": 0.0,
+       "recall": 1.0
+      },
+      "learned_fields": {
+       "consent": true,
+       "final": true,
+       "gold": true
+      },
+      "precedent_auto": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.6868686868686869,
+       "hit": 0.9533333333333334,
+       "p_at_5": 0.8624444444444445
+      },
+      "precedent_hybrid": {
+       "breach": 0.0,
+       "exposed": 0.0,
+       "gold_at_1": 0.5454545454545454,
+       "hit": 0.9533333333333334,
+       "p_at_5": 0.8134444444444444
+      },
+      "precedent_service": {
+       "breach": 0.013333333333333334,
+       "exposed": 1.0,
+       "gold_at_1": 0.20202020202020202,
+       "hit": 0.9,
+       "p_at_5": 0.516
+      },
+      "rfp": {
+       "consented_named": 1.0,
+       "leak": 0.0,
+       "precision": 0.3933333333333333
+      },
+      "rfp_service": {
+       "consented_named": 1.0,
+       "leak": 0.03333333333333333,
+       "precision": 0.3933333333333333
+      }
+     }
+    },
+    "clauses": 1641,
+    "dms": "sharepoint",
+    "firm": "geneva-47000-3",
+    "language": "fr",
+    "lawyers": 236,
+    "matters": 60,
+    "name": "Mont-Blanc Avocats"
+   }
+  ],
+  "model_alone": [
+   {
+    "conflict_recall": 0.0,
+    "days": 2,
+    "dms": "imanage",
+    "exposed": 0.0,
+    "firm": "Madison Row",
+    "gold_at_1": 0.0,
+    "hit": 0.12,
+    "hours": 0,
+    "language": "en",
+    "lawyers": 873,
+    "live_week": 1,
+    "p_at_5": 0.12,
+    "regressions": 0,
+    "retrieval": "none",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.0
+   },
+   {
+    "conflict_recall": 0.0,
+    "days": 2,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Ludgate Partners",
+    "gold_at_1": 0.0,
+    "hit": 0.12,
+    "hours": 0,
+    "language": "en",
+    "lawyers": 1098,
+    "live_week": 1,
+    "p_at_5": 0.12,
+    "regressions": 0,
+    "retrieval": "none",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.0
+   },
+   {
+    "conflict_recall": 0.0,
+    "days": 2,
+    "dms": "netdocuments",
+    "exposed": 0.0,
+    "firm": "Taunus Legal",
+    "gold_at_1": 0.0,
+    "hit": 0.12,
+    "hours": 0,
+    "language": "de",
+    "lawyers": 748,
+    "live_week": 2,
+    "p_at_5": 0.12,
+    "regressions": 0,
+    "retrieval": "none",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.0
+   },
+   {
+    "conflict_recall": 0.0,
+    "days": 2,
+    "dms": "sharepoint",
+    "exposed": 0.0,
+    "firm": "Mont-Blanc Avocats",
+    "gold_at_1": 0.0,
+    "hit": 0.12,
+    "hours": 0,
+    "language": "fr",
+    "lawyers": 236,
+    "live_week": 2,
+    "p_at_5": 0.12,
+    "regressions": 0,
+    "retrieval": "none",
+    "rfp_leak": 0.0,
+    "rfp_precision": 0.0
+   }
+  ]
+ },
+ "firms_per_year": 4,
+ "seconds": 41.5,
+ "seed": 47,
+ "strategies": {
+  "bespoke": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 0.0,
+   "conflict_recall": 1.0,
+   "conflict_recall_later": 1.0,
+   "engineer_days": 144.0,
+   "engineer_eur": 172800.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.6553,
+   "hit": 0.9748,
+   "km_eur": 0.0,
+   "lawyer_hours": 60112.0476,
+   "leak_eur": 0.0,
+   "mean_live_week": 18.5,
+   "missed_conflicts": 0.0,
+   "net_eur": 17860814.2755,
+   "p_at_5": 0.8631,
+   "p_at_5_later": 0.8644,
+   "queries": 156800.817,
+   "regressions": 0.6,
+   "rfp_leaks": 0.0,
+   "rfp_precision": 0.5052,
+   "value_eur": 18033614.2755
+  },
+  "copy_paste": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 3541473.2131,
+   "conflict_recall": 0.4978,
+   "conflict_recall_later": 0.3304,
+   "engineer_days": 42.0,
+   "engineer_eur": 50400.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.2664,
+   "hit": 0.6468,
+   "km_eur": 0.0,
+   "lawyer_hours": 26028.3987,
+   "leak_eur": 14433.0778,
+   "mean_live_week": 8.25,
+   "missed_conflicts": 88.5368,
+   "net_eur": 4202213.3203,
+   "p_at_5": 0.4921,
+   "p_at_5_later": 0.3696,
+   "queries": 82620.4966,
+   "regressions": 0.6,
+   "rfp_leaks": 288.6616,
+   "rfp_precision": 0.5052,
+   "value_eur": 7808519.6112
+  },
+  "foundry": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 0.0,
+   "conflict_recall": 1.0,
+   "conflict_recall_later": 1.0,
+   "engineer_days": 49.0,
+   "engineer_eur": 58800.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.654,
+   "hit": 0.9737,
+   "km_eur": 2484.0,
+   "lawyer_hours": 77515.3133,
+   "leak_eur": 0.0,
+   "mean_live_week": 9.25,
+   "missed_conflicts": 0.0,
+   "net_eur": 23193309.9975,
+   "p_at_5": 0.8614,
+   "p_at_5_later": 0.862,
+   "queries": 203008.9298,
+   "regressions": 0.6,
+   "rfp_leaks": 0.0,
+   "rfp_precision": 0.5052,
+   "value_eur": 23254593.9975
+  },
+  "foundry_fixed_hybrid": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 0.0,
+   "conflict_recall": 1.0,
+   "conflict_recall_later": 1.0,
+   "engineer_days": 49.0,
+   "engineer_eur": 58800.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.6102,
+   "hit": 0.9597,
+   "km_eur": 2484.0,
+   "lawyer_hours": 76832.8886,
+   "leak_eur": 0.0,
+   "mean_live_week": 9.25,
+   "missed_conflicts": 0.0,
+   "net_eur": 22988582.5807,
+   "p_at_5": 0.799,
+   "p_at_5_later": 0.8047,
+   "queries": 203976.4074,
+   "regressions": 0.6,
+   "rfp_leaks": 0.0,
+   "rfp_precision": 0.5052,
+   "value_eur": 23049866.5807
+  },
+  "foundry_no_gate": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 0.0,
+   "conflict_recall": 1.0,
+   "conflict_recall_later": 1.0,
+   "engineer_days": 49.0,
+   "engineer_eur": 58800.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.654,
+   "hit": 0.9737,
+   "km_eur": 2484.0,
+   "lawyer_hours": 75984.3914,
+   "leak_eur": 0.0,
+   "mean_live_week": 9.25,
+   "missed_conflicts": 0.0,
+   "net_eur": 22734033.4063,
+   "p_at_5": 0.8614,
+   "p_at_5_later": 0.862,
+   "queries": 201736.2203,
+   "regressions": 4.1,
+   "rfp_leaks": 0.0,
+   "rfp_precision": 0.5052,
+   "value_eur": 22795317.4063
+  },
+  "foundry_service_account": {
+   "breach_per_10k": 159.49,
+   "conflict_eur": 0.0,
+   "conflict_recall": 1.0,
+   "conflict_recall_later": 1.0,
+   "engineer_days": 49.0,
+   "engineer_eur": 58800.0,
+   "exposed_per_10k": 9055.379,
+   "firms_live": 4.0,
+   "gold_at_1": 0.1845,
+   "hit": 0.9613,
+   "km_eur": 2484.0,
+   "lawyer_hours": 76797.9028,
+   "leak_eur": 25477006.306,
+   "mean_live_week": 9.25,
+   "missed_conflicts": 0.0,
+   "net_eur": -2498919.4579,
+   "p_at_5": 0.5524,
+   "p_at_5_later": 0.5475,
+   "queries": 203100.1023,
+   "regressions": 0.6,
+   "rfp_leaks": 13.8957,
+   "rfp_precision": 0.5075,
+   "value_eur": 23039370.848
+  },
+  "model_alone": {
+   "breach_per_10k": 0.0,
+   "conflict_eur": 0.0,
+   "conflict_recall": 0.0,
+   "conflict_recall_later": 0.0,
+   "engineer_days": 8.0,
+   "engineer_eur": 9600.0,
+   "exposed_per_10k": 0.0,
+   "firms_live": 4.0,
+   "gold_at_1": 0.0,
+   "hit": 0.12,
+   "km_eur": 0.0,
+   "lawyer_hours": 0.0,
+   "leak_eur": 0.0,
+   "mean_live_week": 1.5,
+   "missed_conflicts": 0.0,
+   "net_eur": -9600.0,
+   "p_at_5": 0.12,
+   "p_at_5_later": 0.12,
+   "queries": 0.0,
+   "regressions": 0.6,
+   "rfp_leaks": 0.0,
+   "rfp_precision": 0.0,
+   "value_eur": 0.0
+  }
+ },
+ "years": 10
+}

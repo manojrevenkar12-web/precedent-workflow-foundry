@@ -32,20 +32,20 @@ Each simulated year, 4 firms sign: different languages, DMS, field names, sizes 
 headings and governing laws; about 2,000 clauses and 50 to 80 matters each, with teams, open practice groups and
 ethical walls. Lawyers ask in their own words, a quarter of them in English at German and French firms. One applied AI
 engineer builds the workflows firm by firm. Every design meets the same firms, questions and model releases, and the
-workflows run on each firm's documents against the planted truth. 10 dev years, seed 31; the claims
+workflows run on each firm's documents against the planted truth. 10 held-out years, seed 47; the claims
 below were locked by hash before the held-out years ran, once.
 
-### Results (dev years, mean per year, four firms)
+### Results (held-out years, mean per year, four firms)
 
 | Design | Engineer days | Mean go-live week | Precedent hit rate | Precision at 5, later firms | Conflict recall, later firms | Searches exposing results / 10k | Wall breaches / 10k | RFP entries leaked | Model regressions shipped | Lawyer hours saved | Net value |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A frontier model with no firm search | 8 | 1.5 | 0.120 | 0.120 | 0.00 | 0 | 0 | 0 | 0.4 | 0 | −€10k |
-| Bespoke: each firm's workflows built from scratch | 144 | 18.5 | 0.982 | 0.866 | 1.00 | 0 | 0 | 0 | 0.4 | 58,059 | €17.24m |
-| Copy-paste: the first firm's workflows copied unchanged | 42 | 8.2 | 0.636 | 0.344 | 0.31 | 0 | 0 | 359 | 0.4 | 30,280 | €3.60m |
-| Foundry: templates, learned firm adapters, per-firm evals and gates | 49 | 9.2 | 0.979 | 0.862 | 1.00 | 0 | 0 | 0 | 0.4 | 74,165 | €22.19m |
-| Foundry, but searching with a service account | 49 | 9.2 | 0.961 | 0.569 | 1.00 | 9,055 | 216 | 18 | 0.4 | 72,460 | −€7.84m |
-| Foundry without the per-firm model gate | 49 | 9.2 | 0.979 | 0.862 | 1.00 | 0 | 0 | 0 | 3.7 | 72,027 | €21.55m |
-| Foundry, always hybrid retrieval (no per-firm choice) | 49 | 9.2 | 0.962 | 0.796 | 1.00 | 0 | 0 | 0 | 0.4 | 72,794 | €21.78m |
+| A frontier model with no firm search | 8 | 1.5 | 0.120 | 0.120 | 0.00 | 0 | 0 | 0 | 0.6 | 0 | −€10k |
+| Bespoke: each firm's workflows built from scratch | 144 | 18.5 | 0.975 | 0.864 | 1.00 | 0 | 0 | 0 | 0.6 | 60,112 | €17.86m |
+| Copy-paste: the first firm's workflows copied unchanged | 42 | 8.2 | 0.647 | 0.370 | 0.33 | 0 | 0 | 289 | 0.6 | 26,028 | €4.20m |
+| Foundry: templates, learned firm adapters, per-firm evals and gates | 49 | 9.2 | 0.974 | 0.862 | 1.00 | 0 | 0 | 0 | 0.6 | 77,515 | €23.19m |
+| Foundry, but searching with a service account | 49 | 9.2 | 0.961 | 0.547 | 1.00 | 9,055 | 159 | 14 | 0.6 | 76,798 | −€2.50m |
+| Foundry without the per-firm model gate | 49 | 9.2 | 0.974 | 0.862 | 1.00 | 0 | 0 | 0 | 4.1 | 75,984 | €22.73m |
+| Foundry, always hybrid retrieval (no per-firm choice) | 49 | 9.2 | 0.960 | 0.805 | 1.00 | 0 | 0 | 0 | 0.6 | 76,833 | €22.99m |
 
 Lawyer hours are valued at €300; net value subtracts engineer and KM time, exposures (€50), wall breaches (€5,000)
 and conflicts the workflow missed (€40,000).
@@ -54,27 +54,27 @@ and conflicts the workflow missed (€40,000).
 
 **The foundry ships at the bespoke quality in a third of the time.** Four firms take 49 engineer days against
 144 bespoke (34%); firms go live in week 9.2 on average instead of 18.5, 9.2 weeks
-earlier, with a precedent hit rate of 0.979 against 0.982. Lawyers save 74,165 hours a year against
-58,059, and the foundry nets €22.19m against €17.24m (€4.94m more).
+earlier, with a precedent hit rate of 0.974 against 0.975. Lawyers save 77,515 hours a year against
+60,112, and the foundry nets €23.19m against €17.86m (€5.33m more).
 
 ![Precision at later firms](docs/charts/precision.svg)
 
 **Copy-paste is cheap and breaks quietly.** At the firms after the first, a copied workflow reads the wrong DMS fields
-and the wrong language: precedent precision falls to 0.34 against 0.86, the KM precedent comes first in
-23% of searches against 66%, conflict checks find 31% of planted conflicts against 100%, and the RFP
-workflow, which cannot find the consent field, names clients without consent 359 times a year. Net value
-€3.60m, €18.58m less than the foundry.
+and the wrong language: precedent precision falls to 0.37 against 0.86, the KM precedent comes first in
+27% of searches against 65%, conflict checks find 33% of planted conflicts against 100%, and the RFP
+workflow, which cannot find the consent field, names clients without consent 289 times a year. Net value
+€4.20m, €18.99m less than the foundry.
 
 ![Exposure](docs/charts/exposure.svg)
 
 **Search as the asker, never as a service account.** Wiring the same workflows through a service account, the common
 shortcut when an agent calls a search API, looks almost as good (hit rate 0.961), and shows lawyers something
-they may not read in 9,055 of every 10,000 searches, 216 of them from behind an ethical wall. Net value
-−€7.84m.
+they may not read in 9,055 of every 10,000 searches, 159 of them from behind an ethical wall. Net value
+−€2.50m.
 
 **Per-firm evals pay.** The labelled set chose BM25 over hybrid at 88% of firms and was right on the test
-queries at 100%; always shipping hybrid gives precision 0.80 against 0.86. Scoring each model
-release on each firm's eval ships 0.4 drafting regressions a year against 3.7 without the gate.
+queries at 92%; always shipping hybrid gives precision 0.80 against 0.86. Scoring each model
+release on each firm's eval ships 0.6 drafting regressions a year against 4.1 without the gate.
 
 **A model alone is not a product.** Without the firm's search, a frontier model answers 0.12 of precedent questions
 with the firm's own precedent, and lawyers stop using it.
@@ -83,33 +83,33 @@ with the firm's own precedent, and lawyers stop using it.
 
 | Firm | Language | DMS | Lawyers | Clauses | Precision at 5, bespoke | Copy-paste | Foundry | Retrieval chosen | Live week, bespoke | Foundry |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mont-Blanc Avocats | fr | sharepoint | 389 | 2,152 | 0.79 | 0.79 | 0.79 | bm25 | 8 | 8 |
-| Limmat Legal | de | imanage | 635 | 1,724 | 0.92 | 0.25 | 0.92 | bm25 | 15 | 9 |
-| Madison Row | en | imanage | 840 | 1,990 | 0.87 | 0.24 | 0.87 | bm25 | 22 | 10 |
-| Taunus Legal | de | netdocuments | 439 | 1,945 | 0.90 | 0.24 | 0.90 | bm25 | 29 | 10 |
+| Madison Row | en | imanage | 873 | 1,870 | 0.86 | 0.86 | 0.86 | bm25 | 8 | 8 |
+| Ludgate Partners | en | netdocuments | 1,098 | 1,572 | 0.87 | 0.47 | 0.87 | bm25 | 15 | 9 |
+| Taunus Legal | de | netdocuments | 748 | 1,776 | 0.85 | 0.28 | 0.82 | bm25 | 22 | 10 |
+| Mont-Blanc Avocats | fr | sharepoint | 236 | 1,641 | 0.86 | 0.45 | 0.86 | bm25 | 29 | 10 |
 
 ### The components, measured on 40 simulated firms
 
 - The adapter learned the executed-document field at 100% of firms, the KM-precedent field at 100% and the
   consent field at 100%, from 52 labels each.
-- Precedent precision at 5: 0.88 in German, 0.86 in English, 0.82 in French.
+- Precedent precision at 5: 0.90 in German, 0.86 in English, 0.81 in French.
 - The curation agent found 99% of 405 stale KM precedents at 100% precision.
 - RFP entries match both the practice and the sector asked for 51% of the time.
 
 ### Each design against the foundry, year by year
 
-Difference foundry minus design, and the number of dev years the foundry was better.
+Difference foundry minus design, and the number of held-out years the foundry was better.
 
 | Design | Net value | Precision at 5 | Engineer days |
 |---|---|---|---|
-| A frontier model with no firm search | €22.20m (10/10) | +0.741 (10/10) | +41 (0/10) |
-| Bespoke: each firm's workflows built from scratch | €4.94m (10/10) | -0.003 (0/10) | -95 (10/10) |
-| Copy-paste: the first firm's workflows copied unchanged | €18.58m (10/10) | +0.389 (10/10) | +7 (0/10) |
-| Foundry, but searching with a service account | €30.03m (10/10) | +0.299 (10/10) | +0 (0/10) |
-| Foundry without the per-firm model gate | €641k (6/10) | +0.000 (0/10) | +0 (0/10) |
-| Foundry, always hybrid retrieval (no per-firm choice) | €411k (9/10) | +0.062 (10/10) | +0 (0/10) |
+| A frontier model with no firm search | €23.20m (10/10) | +0.741 (10/10) | +41 (0/10) |
+| Bespoke: each firm's workflows built from scratch | €5.33m (10/10) | -0.002 (0/10) | -95 (10/10) |
+| Copy-paste: the first firm's workflows copied unchanged | €18.99m (10/10) | +0.369 (10/10) | +7 (0/10) |
+| Foundry, but searching with a service account | €25.69m (10/10) | +0.309 (10/10) | +0 (0/10) |
+| Foundry without the per-firm model gate | €459k (6/10) | +0.000 (0/10) | +0 (0/10) |
+| Foundry, always hybrid retrieval (no per-firm choice) | €205k (8/10) | +0.062 (10/10) | +0 (0/10) |
 
-### Pre-registered claims (9 of 9 hold on the dev years)
+### Pre-registered claims (9 of 9 hold on the held-out years)
 
 - ✅ **foundry_ships_faster_at_bespoke_quality**: Workflows built as templates with learned firm adapters take at most 40% of the engineer days of building each firm from scratch, put firms live at least eight weeks earlier on average, and keep at least 99% of the bespoke precedent-search hit rate.
 - ✅ **foundry_beats_bespoke_and_copy_every_year**: The foundry beats bespoke builds and copy-paste reuse on net value in every one of the ten years.
@@ -142,7 +142,7 @@ before the held-out years ran once ([docs/HELDOUT_LOG.md](docs/HELDOUT_LOG.md)).
 ```bash
 pip install -e ".[dev]" -c constraints.txt
 pytest -q
-pwf dev && pwf claims        # 10 years per split, about 42.2 s
+pwf dev && pwf claims        # 10 years per split, about 41.5 s
 pwf readme && pwf export
 
 uvicorn pwf.service.app:app --port 8000
